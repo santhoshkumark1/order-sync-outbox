@@ -1,0 +1,9 @@
+[project]
+name = "order-sync-outbox"
+version = "0.1.0"
+description = "Store-to-ERP order sync with a transactional outbox, idempotent consumer and reconciliation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

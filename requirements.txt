@@ -1,0 +1,2 @@
+# Runtime uses only the Python standard library (sqlite3). Test dependency:
+pytest==8.3.4
